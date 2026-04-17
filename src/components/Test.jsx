@@ -43,9 +43,9 @@ function Test({ quizes: { questions, title, color, icon } }) {
   };
 
   if (questionIndex === questions.length) {
-    toast.success("Congratulations", {
-      icon: "🎉",
-    });
+    // toast.success("Congratulations", {
+    //   icon: "🎉",
+    // });
     return (
       <>
         <Result

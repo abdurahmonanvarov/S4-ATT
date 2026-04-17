@@ -18,7 +18,7 @@ function Result({ title, color, icon, correctAnswerCount, questionsLength }) {
             <span>{title}</span>
           </div>
           <div className="big-text">{correctAnswerCount}</div>
-          <p>out of {questionsLength}</p>
+          <p>out of 20</p>
         </div>
         <Link className="btn" to="/">
           Play Again
